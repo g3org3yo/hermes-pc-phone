@@ -1,5 +1,7 @@
 # PC - Phone
 
+[![release](https://img.shields.io/github/v/release/g3org3yo/hermes-pc-phone?label=download)](https://github.com/g3org3yo/hermes-pc-phone/releases/latest)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Hermes desktop plugin](https://img.shields.io/badge/Hermes-desktop%20plugin-6b46c1)](https://github.com/NousResearch/hermes-agent)
 
